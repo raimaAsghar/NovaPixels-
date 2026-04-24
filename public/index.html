@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaPixels - AI Image Generation</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <h2>NovaPixels</h2>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <div class="nav-links" id="navLinks">
+          <a href="#features">Features</a>
+          <a href="#about">About</a>
+          <button id="themeToggle" class="theme-toggle" title="Toggle theme">
+            <span id="themeIcon">🌙</span>
+          </button>
+          <a
+            style="width: 100px; color: white"
+            href="/login"
+            class="btn-primary"
+            >Login</a
+          >
+          <a
+            style="width: 100px; color: white"
+            href="/signup"
+            class="btn-primary"
+          >
+            Sign Up</a
+          >
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <div class="mobile-menu-toggle" id="mobileMenuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Transform Your Ideas Into Stunning Images</h1>
+          <p>
+            Harness the power of AI to generate beautiful, unique images from
+            simple text prompts. Create art, illustrations, and visuals like
+            never before.
+          </p>
+          <div class="hero-buttons">
+            <a href="/signup" class="btn-primary btn-large">
+              Get Started Free</a
+            >
+            <a href="#features" class="btn-secondary btn-large">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="ai-preview-card">
+            <div class="ai-loader">
+              <div class="pulse-dot"></div>
+              <div class="pulse-dot"></div>
+              <div class="pulse-dot"></div>
+            </div>
+
+            <h3>Generating Your Image</h3>
+            <p class="subtext">AI is turning your prompt into art...</p>
+
+            <div class="prompt-box">
+              "A futuristic city glowing at night, ultra detailed, cinematic
+              lighting"
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <div class="container">
+          <h2>Powerful Features</h2>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon">⚡</div>
+              <h3>Lightning Fast</h3>
+              <p>
+                Generate high-quality images in seconds using advanced AI
+                technology.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">🎯</div>
+              <h3>Precise Control</h3>
+              <p>
+                Fine-tune your creations with detailed prompts and style
+                preferences.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">💾</div>
+              <h3>Save & Download</h3>
+              <p>
+                Keep your creations safe with cloud storage and easy downloads.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">📱</div>
+              <h3>Cross Platform</h3>
+              <p>
+                Access your AI art studio from any device, anywhere, anytime.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">🚀</div>
+              <h3>High Performance</h3>
+              <p>
+                Experience smooth and quick image generation without any delays.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">🧠</div>
+              <h3>Smart AI</h3>
+              <p>
+                Generate high-quality images using advanced AI understanding of
+                your prompts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div class="container">
+          <div class="about-content">
+            <div class="about-text">
+              <h2>About NovaPixels</h2>
+              <p>
+                NovaPixels is a cutting-edge platform that democratizes creative
+                expression through artificial intelligence. Our mission is to
+                empower everyone to create stunning visual content, regardless
+                of their artistic background.
+              </p>
+              <p>
+                Using Google's advanced Gemini AI model, we transform your text
+                descriptions into beautiful, unique images that capture your
+                imagination perfectly.
+              </p>
+              <ul class="about-features">
+                <li>- State-of-the-art AI technology</li>
+                <li>- Secure user authentication</li>
+                <li>- Complete generation history</li>
+                <li>- Unlimited creative possibilities</li>
+              </ul>
+            </div>
+            <div class="about-stats">
+              <div class="stat">
+                <h3>10K+</h3>
+                <p>Images Generated</p>
+              </div>
+              <div class="stat">
+                <h3>1K+</h3>
+                <p>Happy Users</p>
+              </div>
+              <div class="stat">
+                <h3>99.9%</h3>
+                <p>Uptime</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <h3>NovaPixels</h3>
+            <p>Transforming imagination into reality</p>
+          </div>
+          <div class="footer-links">
+            <div class="footer-section">
+              <h4>Product</h4>
+              <a href="#features">Features</a>
+              <a href="/signup">Get Started</a>
+            </div>
+            <div class="footer-section">
+              <h4>Company</h4>
+              <a href="#about">About</a>
+              <a href="/login">Login</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 NovaPixels. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Theme toggle functionality
+      const themeToggle = document.getElementById("themeToggle");
+      const themeIcon = document.getElementById("themeIcon");
+      const html = document.documentElement;
+
+      // Check for saved theme preference or default to dark mode
+      const currentTheme = localStorage.getItem("theme") || "dark";
+      html.setAttribute("data-theme", currentTheme);
+      updateThemeIcon(currentTheme);
+
+      themeToggle.addEventListener("click", () => {
+        const currentTheme = html.getAttribute("data-theme");
+        const newTheme = currentTheme === "dark" ? "light" : "dark";
+
+        html.setAttribute("data-theme", newTheme);
+        localStorage.setItem("theme", newTheme);
+        updateThemeIcon(newTheme);
+      });
+
+      function updateThemeIcon(theme) {
+        themeIcon.textContent = theme === "dark" ? "☀️" : "🌙";
+      }
+
+      // Mobile menu functionality
+      const mobileMenuToggle = document.getElementById("mobileMenuToggle");
+      const navLinks = document.getElementById("navLinks");
+
+      mobileMenuToggle.addEventListener("click", () => {
+        mobileMenuToggle.classList.toggle("active");
+        navLinks.classList.toggle("mobile-open");
+
+        // Prevent body scroll when menu is open
+        if (navLinks.classList.contains("mobile-open")) {
+          document.body.style.overflow = "hidden";
+        } else {
+          document.body.style.overflow = "";
+        }
+      });
+
+      // Close mobile menu when clicking on links
+      navLinks.addEventListener("click", (e) => {
+        if (e.target.tagName === "A") {
+          mobileMenuToggle.classList.remove("active");
+          navLinks.classList.remove("mobile-open");
+          document.body.style.overflow = "";
+        }
+      });
+
+      // Close mobile menu when clicking outside
+      document.addEventListener("click", (e) => {
+        if (
+          !navLinks.contains(e.target) &&
+          !mobileMenuToggle.contains(e.target)
+        ) {
+          mobileMenuToggle.classList.remove("active");
+          navLinks.classList.remove("mobile-open");
+          document.body.style.overflow = "";
+        }
+      });
+
+      // Handle window resize
+      window.addEventListener("resize", () => {
+        if (window.innerWidth > 768) {
+          mobileMenuToggle.classList.remove("active");
+          navLinks.classList.remove("mobile-open");
+          document.body.style.overflow = "";
+        }
+      });
+    </script>
+    <div style="position: fixed; bottom: 15px; right: 15px">
+      <widget-web-component
+        theme="solarFlare"
+        website-name="ImagineAI"
+        projectid="cmbsztjz80001l9zhlp7y8w1y"
+      ></widget-web-component>
+    </div>
+
+    <script src="https://widget.opinify.in/widget.umd.js"></script>
+  </body>
+</html>
